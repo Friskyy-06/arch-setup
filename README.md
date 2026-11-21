@@ -5,8 +5,11 @@ I tend to reinstall pretty often so this could really come in handy.
 My hardware configuration:
 
  Laptop model: Lenovo Ideapad slim 3 15AMN8
+ 
  CPU: AMD Ryzen 5 7520U (8) @ 4.39 GHz
+ 
  GPU: AMD Radeon 610M [Integrated]
+ 
  RAM: 13.46 GB
 
  I also use KDE Plasma so this script is tailored for that kinda setup.
